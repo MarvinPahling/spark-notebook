@@ -40,8 +40,8 @@ def _(mo):
     # There are even cool Widgets
     dropdown_dict = mo.ui.dropdown(
         options={
-            "Small Dataset": "./project/src/datasets/my_dataset_1/",
-            "Large Dataset": "./project/src/datasets/my_dataset_2/",
+            "Small Dataset": "./src/datasets/my_dataset_1/",
+            "Large Dataset": "./src/datasets/my_dataset_2/",
         },
         value="Small Dataset",
         label="Choose the Dataset",
